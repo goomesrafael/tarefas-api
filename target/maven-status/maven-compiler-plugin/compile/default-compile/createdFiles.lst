@@ -1,0 +1,6 @@
+com\example\tarefas_api\TarefasApiApplication.class
+com\example\tarefas_api\controller\TarefaController.class
+com\example\tarefas_api\repository\TarefaRepository.class
+com\example\tarefas_api\model\Tarefa.class
+com\example\tarefas_api\exception\ApiExceptionHandler.class
+com\example\tarefas_api\service\TarefaService.class
